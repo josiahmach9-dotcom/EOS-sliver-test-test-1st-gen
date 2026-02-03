@@ -1,0 +1,21 @@
+# Eos Silver 1st Gen - Voice Assistant Dependencies
+# Raspberry Pi 3/4 compatible, lightweight
+
+# Audio I/O
+pyaudio>=0.2.13
+
+# Speech-to-Text (offline)
+vosk>=0.3.45
+
+# Wake word detection (offline)
+openwakeword>=0.6.0
+
+# Text-to-Speech (offline)
+pyttsx3>=2.90
+
+# Web scraping for fallback answers
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
+# Audio processing
+numpy>=1.24.0
